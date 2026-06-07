@@ -1,5 +1,7 @@
 # OTA (Over-The-Air) Firmware Güncelleme Sistemi
 
+[![YouTube Video](https://img.shields.io/badge/YouTube-Video_İzle-red?style=for-the-badge&logo=youtube)](https://youtu.be/pHdSu8ZVLPI)
+
 ## Proje Özeti
 
 Bu proje, Contiki-NG işletim sistemi üzerinde çalışan Z1 düğümler arasında **kablosuz firmware aktarımı (OTA)** gerçekleştiren bir sistemdir. Cooja simülatöründe 3 düğümlü bir senaryo üzerinde çalışır:
