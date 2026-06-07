@@ -1,6 +1,6 @@
 # OTA (Over-The-Air) Firmware Güncelleme Sistemi
 
-[![YouTube Video](https://img.shields.io/badge/YouTube-Video_İzle-red?style=for-the-badge&logo=youtube)](https://youtu.be/pHdSu8ZVLPI)
+[![YouTube Video](https://img.shields.io/badge/YouTube-ANLATIM VIDEOSU-red?style=for-the-badge&logo=youtube)](https://youtu.be/pHdSu8ZVLPI)
 
 ## Proje Özeti
 
